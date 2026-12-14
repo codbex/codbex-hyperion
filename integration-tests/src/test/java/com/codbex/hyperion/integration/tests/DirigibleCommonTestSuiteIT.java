@@ -18,15 +18,11 @@ import org.junit.platform.suite.api.Suite;
 
 @Suite
 @SelectClasses({//
-        ApproveLeaveRequestBpmIT.class, //
         BPMStarterTemplateIT.class, //
         CreateNewProjectIT.class, //
         CsvimIT.class, //
         CustomSecurityIT.class, //
         DatabasePerspectiveIT.class, //
-        DeclineLeaveRequestBpmIT.class, //
-        GitPerspectiveIT.class, //
-        MailIT.class, //
         MessagingFacadeIT.class, //
         SecurityIT.class, //
         TerminalIT.class//
