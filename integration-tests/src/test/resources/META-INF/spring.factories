@@ -1,0 +1,1 @@
+org.springframework.context.ApplicationContextInitializer=com.codbex.hyperion.integration.tests.JavaScriptTestsExclusion
