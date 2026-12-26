@@ -2,7 +2,7 @@
 
 [![Build Status](https://github.com/codbex/codbex-hyperion/actions/workflows/build.yaml/badge.svg)](https://github.com/codbex/codbex-hyperion/actions/workflows/build.yaml)
 [![Eclipse License](https://img.shields.io/badge/License-EPL%202.0-brightgreen.svg)](https://github.com/codbex/codbex-hyperion/blob/main/LICENSE)
-[![Maven Central](https://img.shields.io/maven-central/v/com.codbex.hyperion/codbex-hyperion-application.svg)](https://central.sonatype.com/namespace/com.codbex.hyperion)
+[![Release](https://img.shields.io/github/v/release/codbex/codbex-hyperion?label=release)](https://github.com/codbex/codbex-hyperion/releases/latest)
 
 Hyperion Edition provides the Business Processes modeling, management and operation components.
 
